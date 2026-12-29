@@ -4,7 +4,7 @@
 
 Kebijakan Sanksi ini merupakan bagian dari ketentuan resmi Komunitas Arclightium yang mengatur bentuk tindakan disipliner terhadap anggota yang melanggar peraturan komunitas, peraturan permainan, maupun ketentuan moderasi.
 
-Kebijakan ini bertujuan untuk menjaga ketertiban, keamaan, integritas, dan kenyamanan seluruh anggota dalam ekosistem Arclightium.
+Kebijakan ini bertujuan untuk menjaga ketertiban, keamanan, integritas, dan kenyamanan seluruh anggota dalam ekosistem Arclightium.
 
 Setiap sanksi akan diberikan berdasarkan tingkat pelanggaran, dampak yang ditimbulkan, bukti yang tersedia, serta riwayat pelanggaran terkait.
 
@@ -12,7 +12,7 @@ Setiap sanksi akan diberikan berdasarkan tingkat pelanggaran, dampak yang ditimb
 
 ## 2. TINGKATAN SANKSI
 
-Arclightium menerapkan beberapa tingkatan sanksi, yang sebagaimana sudah dijelaskan sebelumnya pada peraturan Komunitas Arclightium. ([Tingkatan Sanksi](../rules/id_ID.md#iv-penegakan-peraturan-dan-sanksi))
+Arclightium menerapkan beberapa tingkatan sanksi, yang sebagaimana sudah dijelaskan sebelumnya pada Peraturan Komunitas Arclightium. ([Tingkatan Sanksi](../rules/id_ID.md#iv-penegakan-peraturan-dan-sanksi))
 
 ### 2.1 PERINGATAN (_Warning_)
 
