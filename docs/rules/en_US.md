@@ -63,7 +63,7 @@ Terms from other platforms used by Arclightium must also be complied with in acc
 
 ---
 
-## II. GAME RULES
+## II. GAMEPLAY RULES
 
 Rules governing gameplay activities, competitive integrity, and interactions among players in the Arclightium game environment.
 
